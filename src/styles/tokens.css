@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0c0b;
+  --panel: #111413;
+  --card: #1a1e1d;
+  --elevated: #222726;
+  --border: #2a2f2e;
+  --accent: #b8f23c;
+  --accent-soft: rgb(184 242 60 / 14%);
+  --text: #f4f6f5;
+  --muted: #a8b0ad;
+  --success: #b8f23c;
+  --warning: #f5a524;
+  --warning-soft: rgb(245 165 36 / 12%);
+  --danger: #f2564b;
+  --info: #5bb6ff;
+  --purple: #c6a0ff;
+  --disabled-surface: #343a38;
+  --shimmer-mid: #303634;
+  --scrim: rgb(0 0 0 / 65%);
+  --shadow: rgb(0 0 0 / 50%);
+  --radius-card: 16px;
+  --radius-control: 12px;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+  --radius-small: 8px;
+  --radius-compact: 9px;
+  --radius-icon: 11px;
+  --radius-modal: 20px;
+  --email-bg: #f4f6f5;
+  --email-card: #ffffff;
+  --email-text: #17201b;
+  --email-muted: #48544e;
+  --email-border: #dce3de;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-px-0: 0px;
+  --space-px-1: 1px;
+  --space-px-2: 2px;
+  --space-px-3: 3px;
+  --space-px-4: 4px;
+  --space-px-5: 5px;
+  --space-px-6: 6px;
+  --space-px-7: 7px;
+  --space-px-8: 8px;
+  --space-px-9: 9px;
+  --space-px-10: 10px;
+  --space-px-11: 11px;
+  --space-px-12: 12px;
+  --space-px-13: 13px;
+  --space-px-14: 14px;
+  --space-px-15: 15px;
+  --space-px-16: 16px;
+  --space-px-18: 18px;
+  --space-px-20: 20px;
+  --space-px-22: 22px;
+  --space-px-24: 24px;
+  --space-px-25: 25px;
+  --space-px-26: 26px;
+  --space-px-28: 28px;
+  --space-px-30: 30px;
+  --space-px-32: 32px;
+  --space-px-34: 34px;
+  --space-px-40: 40px;
+  --space-px-44: 44px;
+  --space-px-45: 45px;
+  --space-px-64: 64px;
+  --space-px-76: 76px;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button {
+  color: inherit;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}

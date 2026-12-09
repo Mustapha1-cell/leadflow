@@ -1,0 +1,17 @@
+{
+  "name": "LeadFlow",
+  "short_name": "LeadFlow",
+  "description": "Business lead management demo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0C0B",
+  "theme_color": "#0A0C0B",
+  "icons": [
+    {
+      "src": "/leadflow-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# LeadFlow standing rules
+- Do not ask questions. Make reasonable assumptions and list them in the final report.
+- Mobile-first at 390px; breakpoints: mobile <768, tablet 768–1023, desktop >=1024, wide >=1280.
+- Premium near-black and charcoal interface, sparse lime accent and compact layouts.
+- Always pair status/priority color with a text label.
+- Use design tokens for colors, spacing and radii. No hard-coded component hex values.
+- All data access goes through `src/services`; components never access localStorage.
+- Enforce agent data scope in services/selectors.
+- Every list/screen needs empty, loading skeleton, and error states.
+- Touch targets >=44px, visible focus states, readable dark-theme contrast.
+- Backend-dependent actions must be labeled Preview or Planned.
+- Currency is configured once as `CURRENCY` in `src/lib/currency.ts`.
+- Keep code typed and clean; test pure metric/selectors.
+- Never write minified or one-line source code. Keep source files small, formatted, and readable; run Prettier across `src/`.

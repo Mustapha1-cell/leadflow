@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content:['./index.html','./src/**/*.{ts,tsx}'], theme:{extend:{colors:{bg:'var(--bg)',panel:'var(--panel)',card:'var(--card)',elevated:'var(--elevated)',border:'var(--border)',accent:'var(--accent)',ink:'var(--text)',muted:'var(--muted)',success:'var(--success)',warning:'var(--warning)',danger:'var(--danger)',info:'var(--info)'},borderRadius:{card:'var(--radius-card)',control:'var(--radius-control)',pill:'var(--radius-pill)'},spacing:{'18':'4.5rem'}}}, plugins:[] };
